@@ -1,0 +1,24 @@
+why we called it as exploratory?
+Because we dont know anything about the dataset before doing analysis.
+-We are doing 2D, 3D plotting along with statistical techniques and the mathematics(Linear Algebra)
+3 types of EDA-
+1.Univariate analysis-
+When we are doing analysis on single column
+2.Bivariate analysis-
+When we are performing the analysis on two columns
+3.Multivariate analysis-
+When we are performing the analysis on more than 2 columns.
+
+Balanced vs Imbalanced:
+All the real time data is naturally imbalanced. 
+If a dataset is imbalanced there is multiple techniques to make it balance.
+1.undersampling
+2.oversampling
+3.class weight technique
+4.SMOTE
+5.use right evaluation matrix
+6.VAE etc
+
+problem stmts:
+1. Regression
+2. Classification
