@@ -1,0 +1,28 @@
+Steps-
+1. BASIC-
+Info, describe,duplicates,missing values.
+
+2. Univariate Analysis-
+    1. Distplot
+    2. Skewness
+    3. Kutosis
+    4. QQ-plot
+    5. Clt 
+    6. CDF
+    7. Empirical Rules
+    8. Chebyshevs theorem
+    9. IQR
+Categorical columns- value_counts, bar-plot
+
+3. Bivariate Analysis
+Numerical vs numerical- scatterplot, correlation
+
+Categorical vs numerical-Boxplot
+
+Categorical vs Categorical-crosstab(pd.crosstab)
+
+4. Multivariate analysis
+Pairplot, facetgrid, correlation-matrix
+
+
+
